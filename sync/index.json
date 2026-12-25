@@ -2086,6 +2086,20 @@
     "sports-app/export/odds_extra/propline_game_lines.csv",
     "sports-app/export/odds_extra/propline_props.csv"
    ]
+  },
+  {
+   "version": "2026-12-25T162428Z",
+   "sha256": "e9d752d077e7dc72e4036f3be3804c3df1dbef81699f564bb64b1b1dc4816a15",
+   "parts": 1,
+   "files": 9,
+   "bytes": 683664,
+   "missing_only": [
+    "sports-app/export/nfl.json",
+    "sports-app/export/nfl_injuries.json",
+    "sports-app/export/upcoming.json",
+    "sports-app/export/odds_extra/propline_game_lines.csv",
+    "sports-app/export/odds_extra/propline_props.csv"
+   ]
   }
  ]
 }
